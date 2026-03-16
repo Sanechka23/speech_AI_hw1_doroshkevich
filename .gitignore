@@ -1,0 +1,15 @@
+# Dataset
+data/
+
+# Logs
+logs/
+lightning_logs/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Local environment
+.env
+.venv
+venv/
